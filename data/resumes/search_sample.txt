@@ -1,0 +1,11 @@
+John Doe is a Software Engineer.
+
+He has 4 years of experience working with Python,
+Django, and PostgreSQL.
+
+He also worked with AWS and Docker.
+
+At his previous company, he developed Python-based
+microservices.
+
+His current focus is backend engineering.
