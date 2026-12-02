@@ -1,7 +1,7 @@
 
-# AI Resume Assistant
+# LLM File System Assistant
 
-An AI-powered resume assistant that uses LLM function calling
+An LLM File System Assistant that uses LLM function calling
 to perform filesystem operations and analyze resume documents
 through natural language queries.
 
