@@ -18,7 +18,9 @@ print("\nTOOL CALLS:")
 
 if message.tool_calls:
     for tool_call in message.tool_calls:
-        print("Tool:", tool_call.function.name)
-        print("Arguments:", tool_call.function.arguments)
+        print("\n\nTool:", tool_call.function.name)
+        print("\n\nArguments:", tool_call.function.arguments)
+        print("\n\nTool Call ID:", tool_call.id)
+
 else:
     print("The model did not request a tool.")
